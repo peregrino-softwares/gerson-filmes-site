@@ -5,15 +5,15 @@
     <thead><tr><th scope="col">Item do pacote</th>{% for pacote in grupo.pacotes %}<th scope="col">{{ pacote.nome }}</th>{% endfor %}</tr></thead>
     <tbody>
       {% for item, essencial, legado, cinema in [
-        ('Cobertura', 'Cerimônia', 'Cerimônia e recepção', 'Cerimônia, recepção e festa'),
+        ('Cobertura', 'Cerimônia', 'Cerimônia e recepção', 'Cerimônia integral, recepção e festa'),
         ('Horas de cobertura', '5 horas', '8 horas', 'Sem limite de horas'),
         ('Câmeras', '2', '4', '5'),
         ('Making of (preparação)', 'Opcional', 'Só da noiva', 'Da noiva e do noivo ao mesmo tempo'),
         ('Drone na cerimônia', 'Opcional', 'Opcional', 'Incluído'),
         ('Pré-wedding', 'Opcional', 'Opcional', 'Incluído'),
         ('Filme principal', '15 a 25 minutos', '30 a 45 minutos', 'Até 1 hora e 30 minutos'),
-        ('Cerimônia na íntegra', '—', '—', 'Registro completo, sem cortes'),
-        ('Teasers (filmes curtos)', '1 filme artístico', '2 filmes artísticos', '3 filmes artísticos')
+        ('Teasers (filmes curtos)', '1 filme artístico', '2 filmes artísticos', '3 filmes artísticos'),
+        ('Entrega do filme', 'Até 60 dias', 'Até 45 dias', 'Até 25 dias')
       ] %}
       <tr><th scope="row">{{ item }}</th>{% for valor in (essencial, legado, cinema) %}<td><span class="guia-plano" aria-hidden="true">{{ grupo.pacotes[loop.index0].nome }}</span><span>{{ valor }}</span></td>{% endfor %}</tr>
       {% endfor %}

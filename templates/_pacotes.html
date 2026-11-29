@@ -8,20 +8,6 @@
 {% if pacote.descricao or pacote.ideal %}
     <p class="pacote-ideal">{{ pacote.descricao or pacote.ideal }}</p>
 {% endif %}
-{% if pacote.filmagem and pacote.entregas %}
-    <div class="pacote-detalhes">
-{% for titulo, itens in [('O que filmamos', pacote.filmagem), ('O que vocês recebem', pacote.entregas)] %}
-      <div class="pacote-grupo">
-        <h4>{{ titulo }}</h4>
-        <ul>
-{% for item in itens %}
-          <li class="item-detalhado"><strong>{{ item.rotulo }}</strong><span>{{ item.valor }}</span></li>
-{% endfor %}
-        </ul>
-      </div>
-{% endfor %}
-    </div>
-{% else %}
     <ul>
 {% for item in pacote.itens %}
 {% if item is mapping %}
@@ -36,7 +22,6 @@
 {% endfor %}
 {% endif %}
     </ul>
-{% endif %}
 {% if pacote.video %}
     <a class="pacote-link" href="{{ pacote.video }}" target="_blank" rel="noopener noreferrer">Assistir a uma cerimônia completa <i aria-hidden="true">↗</i></a>
 {% endif %}
