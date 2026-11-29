@@ -161,59 +161,85 @@ COLECOES = {'Casamento': {'titulo': 'Casamentos',
                'pacotes': [{'indice': '01',
                             'nome': 'Essencial',
                             'selo': '',
-                            'descricao': 'A essência do dia preservada em um filme sensível, '
-                                         'preciso e feito para permanecer.',
+                            'descricao': 'A cerimônia, das primeiras entradas ao beijo dos noivos.',
                             'botao': 'Quero conhecer o Essencial',
-                            'itens': [{'rotulo': 'Cobertura', 'valor': 'Cerimônia'},
-                                      {'rotulo': 'Câmeras', 'valor': '2 câmeras'},
-                                      {'rotulo': 'Teasers', 'valor': '1 filme artístico'},
-                                      {'rotulo': 'Horas de cobertura', 'valor': '5 horas'},
-                                      {'rotulo': 'Áudio',
-                                       'valor': 'Captação profissional diretamente na mesa de som do evento.'},
-                                      {'rotulo': 'Filme principal', 'valor': '15 a 25 minutos'}],
+                            'filmagem': [{'rotulo': 'Cerimônia',
+                                          'valor': 'Registramos as entradas, os votos, a troca de alianças e o beijo '
+                                                   'dos noivos, além das reações de quem acompanha a celebração.'},
+                                         {'rotulo': '5 horas de cobertura e 2 câmeras',
+                                          'valor': 'Dois pontos de vista permitem acompanhar o que acontece no altar '
+                                                   'e as reações dos convidados durante a cerimônia.'},
+                                         {'rotulo': 'Áudio em alta definição',
+                                          'valor': 'Captação direta na mesa de som do evento para preservar a '
+                                                   'clareza das falas e dos votos captados pelos microfones.'}],
+                            'entregas': [{'rotulo': 'Filme principal',
+                                          'valor': 'Uma edição que reúne as falas e os momentos mais marcantes da '
+                                                   'cerimônia.'},
+                                         {'rotulo': '1 teaser',
+                                          'valor': 'Um filme breve com cenas da cerimônia, pensado para compartilhar '
+                                                   'com a família e os amigos.'}],
                             'destaque': False},
                            {'indice': '02',
                             'nome': 'Legado',
                             'selo': '',
-                            'descricao': 'Mais tempo, mais perspectivas e mais espaço para '
-                                         'transformar o dia inteiro em memória.',
+                            'descricao': 'Da preparação da noiva à cerimônia e à recepção.',
                             'botao': 'Quero conhecer o Legado',
-                            'itens': [{'rotulo': 'Cobertura',
-                                       'valor': 'Cerimônia e recepção'},
-                                      {'rotulo': 'Câmeras', 'valor': '4 câmeras'},
-                                      {'rotulo': 'Making of da noiva',
-                                       'valor': 'Registro da preparação da noiva antes da cerimônia'},
-                                      {'rotulo': 'Teasers',
-                                       'valor': '2 filmes artísticos'},
-                                      {'rotulo': 'Horas de cobertura', 'valor': '8 horas'},
-                                      {'rotulo': 'Áudio',
-                                       'valor': 'Captação profissional diretamente na mesa de som do evento.'},
-                                      {'rotulo': 'Filme principal', 'valor': '30 a 45 minutos'}],
+                            'filmagem': [{'rotulo': 'Cerimônia e recepção',
+                                          'valor': 'Registramos a cerimônia desde as primeiras entradas até o beijo '
+                                                   'dos noivos, passando pelos votos e pela troca de alianças. Na '
+                                                   'recepção, acompanhamos a chegada do casal, os abraços, os '
+                                                   'brindes e as homenagens.'},
+                                         {'rotulo': '8 horas de cobertura e 4 câmeras',
+                                          'valor': 'A cobertura acompanha o cronograma do casamento. Na cerimônia, '
+                                                   'as câmeras em posições diferentes permitem registrar momentos '
+                                                   'simultâneos, como a entrada da noiva e a reação do noivo ao '
+                                                   'vê-la.'},
+                                         {'rotulo': 'Making of da noiva',
+                                          'valor': 'Dos brindes de roupão aos últimos ajustes do vestido, '
+                                                   'registramos os detalhes afetivos da preparação e as reações da '
+                                                   'família e das madrinhas ao ver a noiva pronta.'},
+                                         {'rotulo': 'Áudio em alta definição',
+                                          'valor': 'Captação direta na mesa de som do evento para preservar a '
+                                                   'clareza dos votos, discursos e homenagens captados pelos '
+                                                   'microfones.'}],
+                            'entregas': [{'rotulo': 'Filme principal',
+                                          'valor': 'Um filme editado que reúne a preparação da noiva, a cerimônia e '
+                                                   'a recepção, com as falas e reações que ajudam a contar a '
+                                                   'história do dia.'},
+                                         {'rotulo': '2 teasers',
+                                          'valor': 'Dois filmes breves, cada um com sua própria seleção de cenas e '
+                                                   'ritmo de edição.'}],
                             'destaque': True},
                            {'indice': '03',
                             'nome': 'Cinema',
                             'selo': '',
-                            'descricao': 'Preparação do casal, imagens aéreas e cerimônia na '
-                                         'íntegra.',
+                            'descricao': 'A preparação dos dois, filmagem com drone, cerimônia na íntegra, sem '
+                                         'cortes, e recepção.',
                             'botao': 'Quero conhecer o Cinema',
                             'video': 'https://youtu.be/x5tjsdQ_JdI',
-                            'itens': [{'rotulo': 'Cobertura',
-                                       'valor': 'Cerimônia integral, recepção e festa'},
-                                      {'rotulo': 'Câmeras', 'valor': '5 câmeras'},
-                                      {'rotulo': 'Making of noiva e noivo',
-                                       'valor': 'Preparação dos dois registrada ao mesmo tempo'},
-                                      {'rotulo': 'Teasers',
-                                       'valor': '3 filmes artísticos'},
-                                      {'rotulo': 'Horas de cobertura',
-                                       'valor': 'Sem limite de horas'},
-                                      {'rotulo': 'Áudio',
-                                       'valor': 'Captação profissional diretamente na mesa de som do evento.'},
-                                      {'rotulo': 'Filme principal', 'valor': 'Até 1 hora e 30 minutos'}],
-                            'destaque': False,
-                            'extras': [{'rotulo': 'Pré-wedding',
-                                        'valor': 'Ensaio dedicado ao casal'},
-                                       {'rotulo': 'Drone na cerimônia',
-                                        'valor': 'Filmes aéreos cinematográficos durante a cerimônia.'}]}]},
+                            'filmagem': [{'rotulo': 'Cerimônia, recepção e festa',
+                                          'valor': 'Acompanhamos a cerimônia do início ao fim, a chegada à recepção, '
+                                                   'as homenagens e os momentos da festa.'},
+                                         {'rotulo': 'Cobertura sem limite de horas e 5 câmeras',
+                                          'valor': 'As câmeras acompanham a programação do casamento de diferentes '
+                                                   'ângulos.'},
+                                         {'rotulo': 'Making of da noiva e do noivo',
+                                          'valor': 'Registramos a preparação dos dois ao mesmo tempo.'},
+                                         {'rotulo': 'Drone na cerimônia',
+                                          'valor': 'Imagens aéreas cinematográficas durante a cerimônia.'},
+                                         {'rotulo': 'Pré-wedding', 'valor': 'Ensaio filmado dedicado ao casal.'},
+                                         {'rotulo': 'Áudio em alta definição',
+                                          'valor': 'Captação direta na mesa de som do evento para preservar a '
+                                                   'clareza dos votos, discursos e homenagens captados pelos '
+                                                   'microfones.'}],
+                            'entregas': [{'rotulo': 'Filme principal',
+                                          'valor': 'Um filme editado de até 1 hora e 30 minutos, com cenas da '
+                                                   'preparação, da cerimônia, da recepção e da festa.'},
+                                         {'rotulo': 'Cerimônia na íntegra',
+                                          'valor': 'O registro completo da cerimônia, do início ao fim, sem cortes.'},
+                                         {'rotulo': '3 teasers',
+                                          'valor': 'Três filmes breves com seleções de cenas do casamento.'}],
+                            'destaque': False}]},
  '15 anos': {'titulo': '15 anos',
              'nota': 'Atendemos Sete Lagoas, Belo Horizonte e região. O orçamento é enviado pelo '
                      'WhatsApp: ensaio em outra cidade e festas acima de quatro horas entram nessa '

@@ -463,6 +463,17 @@ html:not(.js) .aparece { opacity: 1; transform: none; }
 .item-detalhado strong { display: block; font-weight: 400; color: var(--osso); font-size: 14.5px; line-height: 1.4; }
 .item-detalhado span { display: block; margin-top: 3px; color: var(--cinza); font-size: 13px; line-height: 1.6; }
 
+.pacote-detalhes { margin-top: 24px; }
+.pacote-grupo { border-top: 1px solid var(--linha); padding-top: 18px; }
+.pacote-grupo + .pacote-grupo { margin-top: 22px; }
+.pacote-grupo h4 {
+  margin: 0 0 14px;
+  color: var(--argila-cl);
+  font-size: 13px;
+  font-weight: 500;
+}
+.pacote-grupo ul { border: 0; margin: 0; padding: 0; gap: 13px; }
+
 .pacote-num b { font-weight: 500; color: var(--osso); letter-spacing: .14em; text-transform: uppercase; }
 .pacotes-nota { max-width: 760px; margin: 24px 0 0; color: var(--cinza); font-size: 13px; line-height: 1.7; }
 .pacote-extras { border-top: 1px solid var(--linha); }
