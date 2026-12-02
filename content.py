@@ -160,8 +160,6 @@ COLECOES = {
     'Casamento': {
         'titulo': 'Casamentos',
         'nota': '',
-        'flexibilidade': 'Vocês podem personalizar a cobertura com os serviços adicionais abaixo.',
-        'audio': AUDIO_CASAMENTO,
         'pacotes': [
             {
                 'indice': '01',
