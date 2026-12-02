@@ -154,66 +154,68 @@ PROCESSO = [
 #    direto da descrição para os itens, e o orçamento é enviado pelo
 #    WhatsApp, conforme a data, o local e a duração do evento.
 # ---------------------------------------------------------------
-COLECOES = {'Casamento': {'titulo': 'Casamentos',
-               'nota': '',
-               'flexibilidade': 'As opções podem ser personalizadas. Os ajustes são alinhados na '
-                                'proposta e registrados no contrato.',
-               'pacotes': [{'indice': '01',
-                            'nome': 'Essencial',
-                            'selo': '',
-                            'descricao': 'A essência do dia preservada em um filme sensível, '
-                                         'preciso e feito para permanecer.',
-                            'botao': 'Quero conhecer o Essencial',
-                            'itens': [{'rotulo': 'Cobertura', 'valor': 'Cerimônia'},
-                                      {'rotulo': 'Câmeras', 'valor': '2 câmeras'},
-                                      {'rotulo': 'Teasers', 'valor': '1 filme artístico'},
-                                      {'rotulo': 'Horas de cobertura', 'valor': '5 horas'},
-                                      {'rotulo': 'Áudio',
-                                       'valor': 'Captação profissional diretamente na mesa de som do evento.'},
-                                      {'rotulo': 'Filme principal', 'valor': '15 a 25 minutos'}],
-                            'destaque': False},
-                           {'indice': '02',
-                            'nome': 'Legado',
-                            'selo': '',
-                            'descricao': 'Mais tempo, mais perspectivas e mais espaço para '
-                                         'transformar o dia inteiro em memória.',
-                            'botao': 'Quero conhecer o Legado',
-                            'itens': [{'rotulo': 'Cobertura',
-                                       'valor': 'Cerimônia e recepção'},
-                                      {'rotulo': 'Câmeras', 'valor': '4 câmeras'},
-                                      {'rotulo': 'Making of da noiva',
-                                       'valor': 'Registro da preparação da noiva antes da cerimônia'},
-                                      {'rotulo': 'Teasers',
-                                       'valor': '2 filmes artísticos'},
-                                      {'rotulo': 'Horas de cobertura', 'valor': '8 horas'},
-                                      {'rotulo': 'Áudio',
-                                       'valor': 'Captação profissional diretamente na mesa de som do evento.'},
-                                      {'rotulo': 'Filme principal', 'valor': '30 a 45 minutos'}],
-                            'destaque': True},
-                           {'indice': '03',
-                            'nome': 'Cinema',
-                            'selo': '',
-                            'descricao': 'Preparação do casal, imagens aéreas e cerimônia na '
-                                         'íntegra.',
-                            'botao': 'Quero conhecer o Cinema',
-                            'video': 'https://youtu.be/x5tjsdQ_JdI',
-                            'itens': [{'rotulo': 'Cobertura',
-                                       'valor': 'Cerimônia integral, recepção e festa'},
-                                      {'rotulo': 'Câmeras', 'valor': '5 câmeras'},
-                                      {'rotulo': 'Making of noiva e noivo',
-                                       'valor': 'Preparação dos dois registrada ao mesmo tempo'},
-                                      {'rotulo': 'Teasers',
-                                       'valor': '3 filmes artísticos'},
-                                      {'rotulo': 'Horas de cobertura',
-                                       'valor': 'Sem limite de horas'},
-                                      {'rotulo': 'Áudio',
-                                       'valor': 'Captação profissional diretamente na mesa de som do evento.'},
-                                      {'rotulo': 'Filme principal', 'valor': 'Até 1 hora e 30 minutos'}],
-                            'destaque': False,
-                            'extras': [{'rotulo': 'Pré-wedding',
-                                        'valor': 'Ensaio dedicado ao casal'},
-                                       {'rotulo': 'Drone na cerimônia',
-                                        'valor': 'Filmes aéreos cinematográficos durante a cerimônia.'}]}]},
+AUDIO_CASAMENTO = "Captação em alta definição diretamente na mesa de som do evento."
+
+COLECOES = {
+    'Casamento': {
+        'titulo': 'Casamentos',
+        'nota': '',
+        'flexibilidade': 'Vocês podem personalizar a cobertura com os serviços adicionais abaixo.',
+        'audio': AUDIO_CASAMENTO,
+        'pacotes': [
+            {
+                'indice': '01',
+                'nome': 'Essencial',
+                'descricao': 'Para casais que desejam eternizar a essência do casamento: a cerimônia.',
+                'botao': 'Quero conhecer o Essencial',
+                'itens': [
+                    {'rotulo': 'Cobertura', 'valor': 'Cerimônia'},
+                    {'rotulo': 'Horas de cobertura', 'valor': '4 horas'},
+                    {'rotulo': 'Câmeras', 'valor': '2 câmeras'},
+                    {'rotulo': 'Filme em 4K', 'valor': 'A cerimônia, das primeiras entradas à saída dos noivos.'},
+                    {'rotulo': 'Teasers', 'valor': '1 filme artístico'},
+                    {'rotulo': 'Áudio', 'valor': AUDIO_CASAMENTO},
+                ],
+                'destaque': False,
+            },
+            {
+                'indice': '02',
+                'nome': 'Legado',
+                'descricao': 'Para casais que desejam eternizar cada momento, dos preparativos à celebração.',
+                'botao': 'Quero conhecer o Legado',
+                'itens': [
+                    {'rotulo': 'Cobertura', 'valor': 'Cerimônia e recepção'},
+                    {'rotulo': 'Horas de cobertura', 'valor': '8 horas'},
+                    {'rotulo': 'Câmeras', 'valor': '4 câmeras'},
+                    {'rotulo': 'Making of', 'valor': 'Preparação da noiva'},
+                    {'rotulo': 'Filme em 4K', 'valor': 'O dia completo, da preparação da noiva à festa.'},
+                    {'rotulo': 'Teasers', 'valor': '2 filmes artísticos'},
+                    {'rotulo': 'Áudio', 'valor': AUDIO_CASAMENTO},
+                ],
+                'destaque': True,
+            },
+            {
+                'indice': '03',
+                'nome': 'Cinema',
+                'descricao': 'Para casais que desejam eternizar o casamento sob múltiplas perspectivas, '
+                             'dos preparativos de ambos às imagens aéreas da cerimônia.',
+                'botao': 'Quero conhecer o Cinema',
+                'video': 'https://youtu.be/x5tjsdQ_JdI',
+                'itens': [
+                    {'rotulo': 'Cobertura', 'valor': 'Cerimônia na íntegra, sem cortes, e recepção'},
+                    {'rotulo': 'Horas de cobertura', 'valor': 'Sem limite de horas'},
+                    {'rotulo': 'Câmeras', 'valor': '6 câmeras'},
+                    {'rotulo': 'Making of', 'valor': 'Preparação da noiva e do noivo, simultaneamente'},
+                    {'rotulo': 'Drone na cerimônia', 'valor': 'Imagens aéreas da cerimônia'},
+                    {'rotulo': 'Pré-wedding', 'valor': 'Ensaio filmado do casal'},
+                    {'rotulo': 'Filme em 4K', 'valor': 'A história completa, dos preparativos à recepção.'},
+                    {'rotulo': 'Teasers', 'valor': '4 filmes artísticos'},
+                    {'rotulo': 'Áudio', 'valor': AUDIO_CASAMENTO},
+                ],
+                'destaque': False,
+            },
+        ],
+    },
  '15 anos': {'titulo': '15 anos',
              'nota': 'Atendemos Sete Lagoas, Belo Horizonte e região. O orçamento é enviado pelo '
                      'WhatsApp: ensaio em outra cidade e festas acima de quatro horas entram nessa '
@@ -261,7 +263,10 @@ COLECOES = {'Casamento': {'titulo': 'Casamentos',
 # Formas de pagamento. Fica na mesma seção das coleções: é a primeira pergunta
 # de quem acabou de escolher uma opção, e antes ela só existia lá embaixo, nas
 # dúvidas — muita gente fechava a página antes de chegar lá.
-PAGAMENTO_CASAMENTO = "Entrada de 40% na assinatura do contrato. O saldo restante vence 7 dias antes do evento."
+PAGAMENTO_CASAMENTO = (
+    "40% na assinatura do contrato e 60% até 7 dias antes do casamento. "
+    "Ou o valor total em até 12x no cartão."
+)
 PAGAMENTO = {'casamento': PAGAMENTO_CASAMENTO, 'rotulo': 'Formas de pagamento',
  'texto': 'Entrada de 40% para reservar a data e o restante até 7 dias antes do evento. As '
           'condições de pagamento ficam registradas na proposta e no contrato.'}
