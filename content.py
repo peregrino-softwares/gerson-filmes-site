@@ -296,19 +296,7 @@ SETORES = {
         "titulo_2": "de tudo o que esse dia representa.",
         "abertura": "Cinematografia que emociona.",
 
-
-        "intro_rotulo": "O que fica no filme",
-        "intro_titulo": "A história inteira,<br>na ordem em que aconteceu.",
-        "intro_texto": "",
-
-        "momentos": [
-            {"titulo": "A preparação", "texto": "O quarto cheio, o vestido pendurado, as mãos tremendo no botão da camisa."},
-            {"titulo": "A espera",     "texto": "Os minutos antes de entrar, quando ninguém sabe muito bem o que dizer."},
-            {"titulo": "Os votos",     "texto": "Captados com microfone, do primeiro ao último. É a cena que mais se revê depois."},
-            {"titulo": "Os pais",      "texto": "O abraço que acontece sem aviso e dura mais do que o combinado."},
-            {"titulo": "O brinde",     "texto": "Os discursos, as piadas internas e a mesa inteira rindo junto."},
-            {"titulo": "A pista",      "texto": "Quando o salto sai, a gravata afrouxa e a festa vira o que ela é de verdade."},
-        ],
+        "momentos": [],
 
         "convite_titulo": "Vamos conversar<br><em>sobre o seu dia?</em>",
         "convite_texto": "Conte a data, o lugar e um pouco da história de vocês. Respondemos "
